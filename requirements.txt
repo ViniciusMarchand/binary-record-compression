@@ -1,0 +1,14 @@
+# Compression and detector
+numpy==2.5.5
+zstandard==0.26.0
+
+# Used by BinaryInferno
+scikit-learn==1.9.1
+scipy==1.18.1
+
+# Used to download and open the public datasets
+laspy[lazrs]==2.7.0
+remotezip==0.12.6
+
+# OpenZL cost measure (no Windows package; the xz measure works without it)
+openzl==0.3.0; sys_platform != "win32"

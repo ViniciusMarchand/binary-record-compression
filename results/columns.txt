@@ -1,0 +1,23 @@
+Simulated identifier (whole field, split bytes)
+  from 1 to 20              61,112    56,100
+  control, 0 to 65,535     200,072   200,072
+
+Jena temperature, as 2-byte integers
+  the original high byte changes in  6.4% of the readings
+  the delta high byte is not zero in 52.1%
+  delta on the whole field             365,644
+  delta on the low byte only           352,456
+
+Two Jena temperatures, in a single file (separate fields, merged)
+  as in the file           534,392   498,092
+  control, one shifted     533,824   739,360
+
+The 14 Jena measurements as floats
+  delta made 11 smaller
+  splitting every byte made 13 larger
+
+Jena as integers, whole file
+  true format                     29.37%
+  true format with the merges     29.39%
+  detector v1                     28.76%
+  detector v1 without the merges  30.29%

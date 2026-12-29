@@ -1,0 +1,3 @@
+=== gait: 12,000,000 bytes, 1,000,000 records, detected size 12
+True format      31.51% (3,781,055 bytes)
+Detector v2      31.66% (3,799,172 bytes)

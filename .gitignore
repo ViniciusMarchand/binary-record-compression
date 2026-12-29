@@ -1,0 +1,12 @@
+# Third-party data and programs are downloaded, not published (see CREDITS.md)
+/data/*
+!/data/README.md
+/external/
+
+# Python
+__pycache__/
+.venv*/
+
+# Files created by editor extensions
+/.github/modernize/
+/.vscode/

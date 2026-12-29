@@ -1,0 +1,90 @@
+=== simulated: 1,100,000 bytes, 100,000 records, detected size 11
+Record size only                 11.64%   1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+BinaryInferno                     6.65% to 6.65%, in 4 runs
+True format                       6.65%
+True format, tuned                6.65%   4 LE | 2 LE | 4 LE | 1 LE
+Detector v1                       6.69%   4 LE | 1 | 4 LE | 2 BE
+Detector v2, 8 bytes only         6.69%   4 LE | 1 | 4 LE | 2 BE
+Detector v2, OpenZL cost only     6.65%   4 LE | 2 LE | 4 LE | 1 LE
+Detector v2                       6.65%   4 LE | 2 LE | 4 LE | 1 LE
+
+=== jena_float: 25,233,060 bytes, 420,551 records, detected size 60
+Record size only                 41.11%   1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+BinaryInferno                    24.84% to 24.84%, in 4 runs
+True format                      21.34%
+True format, tuned               21.34%   4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE
+Detector v1                      21.29%   4 LE | 2 LE | 2 | 4 LE | 2 LE | 1 LE | 1 | 4 LE | 2 | 1 LE | 1 | 2 | 1 LE | 1 | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 | 4 | 2 | 1 LE | 1
+Detector v2, 8 bytes only        20.88%   4 LE | 2 LE | 1 | 8 LE | 1 | 4 LE | 2 | 1 LE | 1 | 2 | 1 LE | 1 | 4 LE | 4 LE | 8 | 4 LE | 4 | 4 | 2 | 1 LE | 1
+Detector v2, OpenZL cost only    21.34%   4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE
+Detector v2                      20.45%   4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 4 LE | 8 LE | 4 LE | 4 LE | 4 LE | 4 LE
+
+=== jena_integers: 16,822,040 bytes, 420,551 records, detected size 40
+Record size only                 32.61%   1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+BinaryInferno                    33.80% to 33.80%, in 4 runs
+True format                      29.99%
+True format, tuned               30.33%   4 LE | 4 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 4 LE | 4 LE | 4 LE | 1 LE | 1 LE
+Detector v1                      31.04%   4 LE | 1 LE | 1 | 2 LE | 4 LE | 1 LE | 1 | 2 LE | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 4 LE | 1 LE | 1 LE | 2 | 1 LE | 1 | 2 | 1 LE | 1 | 2 | 2 LE
+Detector v2, 8 bytes only        31.47%   4 LE | 1 LE | 1 | 2 LE | 4 LE | 1 LE | 1 | 8 LE | 4 LE | 1 LE | 1 LE | 2 | 1 LE | 1 | 2 | 1 LE | 1 | 2 | 2 LE
+Detector v2, OpenZL cost only    28.58%   4 LE | 4 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 4 LE | 4 LE | 4 LE | 2 LE | 4 LE
+Detector v2                      28.58%   4 LE | 4 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 4 LE | 4 LE | 4 LE | 2 LE | 4 LE
+
+=== stars: 7,251,916 bytes, 258,997 records, detected size 28
+Record size only                 64.05%   1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+BinaryInferno                    41.81% to 41.88%, in 4 runs
+True format                      32.73%
+True format, tuned               32.73%   8 LE | 8 LE | 2 BE | 2 LE | 4 LE | 4 LE
+Detector v1                      52.63%   1 | 4 LE | 1 LE | 1 LE | 1 | 4 | 2 | 1 | 1 | 4 | 4 | 4
+Detector v2, 8 bytes only        43.28%   8 LE | 4 | 2 | 1 | 1 | 4 | 4 | 4
+Detector v2, OpenZL cost only    49.20%   2 LE | 4 LE | 2 LE | 4 LE | 2 LE | 2 LE | 2 BE | 2 LE | 4 LE | 4 LE
+Detector v2                      32.73%   8 LE | 8 LE | 2 BE | 2 LE | 4 LE | 4 LE
+Detector v1 + 2 fields of 8      32.83%   8 LE | 8 LE | 4 | 4 | 4
+
+=== ecg: 11,102,400 bytes, 462,600 records, detected size 24
+Record size only                 37.13%   1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+BinaryInferno                    36.66% to 36.66%, in 4 runs
+True format                      35.04%
+True format, tuned               35.04%   2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE | 2 LE
+Detector v1                      37.13%   1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1
+Detector v2, 8 bytes only        30.68%   8 LE | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1 | 1 LE | 1
+Detector v2, OpenZL cost only    33.30%   4 LE | 2 LE | 2 LE | 2 LE | 2 LE | 4 LE | 4 LE | 4 LE
+Detector v2                      33.30%   4 LE | 2 LE | 2 LE | 2 LE | 2 LE | 4 LE | 4 LE | 4 LE
+
+=== autzen: 17,000,000 bytes, 500,000 records, detected size 34
+Record size only                 21.28%   1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+BinaryInferno                    18.25% to 19.19%, in 4 runs
+True format                      18.12%
+True format, tuned               18.13%   4 LE | 4 LE | 2 LE | 2 LE | 2 LE | 1 LE | 1 LE | 1 LE | 1 LE | 2 LE | 8 LE | 2 LE | 2 LE | 2 LE
+Detector v1                      19.27%   1 LE | 1 LE | 2 LE | 1 LE | 1 LE | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 4 LE | 2 | 1 | 4 | 1 | 1 LE | 1
+Detector v2, 8 bytes only        18.71%   1 LE | 1 LE | 2 | 1 LE | 1 LE | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 4 LE | 1 | 8 | 1
+Detector v2, OpenZL cost only    17.91%   4 LE | 4 LE | 2 LE | 4 BE | 1 LE | 1 LE | 1 LE | 1 LE | 2 LE | 4 LE | 4 LE | 4 BE | 2 LE
+Detector v2                      17.09%   4 LE | 4 LE | 2 LE | 4 BE | 1 LE | 1 LE | 1 LE | 1 LE | 2 LE | 4 LE | 1 LE | 8 BE | 1 LE
+
+=== nicer: 13,004,238 bytes, 333,442 records, detected size 39
+Record size only                 42.02%   1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+BinaryInferno                    36.36% to 36.36%, in 4 runs
+True format                      36.89%
+True format, tuned               36.57%   2 LE | 1 LE | 4 BE | 1 LE | 1 LE | 1 LE | 1 LE | 1 LE | 2 BE | 1 LE | 1 LE | 1 LE | 1 LE | 2 LE | 4 BE | 1 LE | 2 BE | 4 BE | 2 BE | 2 LE | 4 BE
+Detector v1                      34.83%   4 LE | 1 | 1 LE | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 2 | 4 BE | 2 | 2 | 2 | 1 | 1 | 4 | 4
+Detector v2, 8 bytes only        31.58%   4 | 1 | 1 LE | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 2 | 4 BE | 2 | 2 | 2 | 1 | 1 | 8
+Detector v2, OpenZL cost only    36.10%   2 LE | 1 LE | 4 BE | 1 LE | 1 LE | 4 LE | 1 LE | 1 LE | 4 LE | 1 LE | 4 BE | 1 LE | 2 BE | 4 BE | 4 BE | 4 BE
+Detector v2                      28.88%   2 LE | 1 LE | 4 BE | 1 LE | 8 LE | 2 LE | 2 LE | 4 BE | 1 LE | 2 BE | 4 BE | 8 BE
+
+=== gait: 12,000,000 bytes, 1,000,000 records, detected size 12
+Record size only                 38.00%   1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+BinaryInferno                    38.54% to 38.54%, in 4 runs
+True format                      34.13%
+True format, tuned               34.56%   2 LE | 1 LE | 1 LE | 2 LE | 2 LE | 2 LE | 2 LE
+Detector v1                      37.35%   2 LE | 2 LE | 2 LE | 1 LE | 1 LE | 1 LE | 1 LE | 1 LE | 1 LE
+Detector v2, 8 bytes only        37.35%   2 LE | 2 LE | 2 LE | 1 LE | 1 LE | 1 LE | 1 LE | 1 LE | 1 LE
+Detector v2, OpenZL cost only    34.56%   2 LE | 1 LE | 1 LE | 2 LE | 2 LE | 2 LE | 2 LE
+Detector v2                      34.56%   2 LE | 1 LE | 1 LE | 2 LE | 2 LE | 2 LE | 2 LE
+
+=== kitti: 19,479,264 bytes, 1,217,454 records, detected size 16
+Record size only                 49.91%   1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+BinaryInferno                    25.74% to 31.17%, in 4 runs
+True format                      20.29%
+True format, tuned               20.29%   4 LE | 4 LE | 4 LE | 4 LE
+Detector v1                      24.30%   4 LE | 2 | 1 LE | 4 LE | 1 | 4
+Detector v2, 8 bytes only        24.30%   4 LE | 2 | 1 LE | 4 LE | 1 | 4
+Detector v2, OpenZL cost only    20.29%   4 LE | 4 LE | 4 LE | 4 LE
+Detector v2                      20.29%   4 LE | 4 LE | 4 LE | 4 LE

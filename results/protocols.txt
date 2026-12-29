@@ -1,0 +1,31 @@
+xz, messages as they came
+                             bytes            raw  transposition  BinaryInferno    true format    detector v1
+GPS_RAW_INT                 12,000          46.0%          43.6%          43.8%          44.0%          43.0%
+SCALED_IMU                  22,000          13.5%          12.0%          12.0%          13.4%          13.0%
+ATTITUDE                    28,000          93.6%          84.9%          89.9%          89.9%          84.8%
+ATTITUDE_QUATERNION         32,000          91.9%          84.4%          89.2%          89.2%          83.7%
+LOCAL_POSITION_NED          28,000          90.5%          84.1%          85.9%          88.0%          85.1%
+GLOBAL_POSITION_INT         28,000          49.8%          53.0%          54.6%          54.8%          52.4%
+ATTITUDE_TARGET             14,245          80.9%          78.1%          78.9%          78.1%          77.4%
+POSITION_TARGET_LOCAL_NED   19,227          66.1%          66.8%          66.4%          64.7%          64.3%
+TIMESYNC                     6,560          33.0%          32.9%          33.1%          33.2%          34.6%
+ACTUATOR_CONTROL_TARGET     15,703          48.7%          43.6%          44.9%          45.5%          45.2%
+ALTITUDE                    12,416          50.8%          48.0%          50.4%          48.9%          48.7%
+MAVLink, total             218,151          65.9%          62.3%          64.4%          64.6%          62.3%
+NTP                         48,000          18.1%          48.8%          46.0%          27.5%          30.0%
+
+xz, messages sorted by time
+                             bytes            raw  transposition  BinaryInferno    true format    detector v1
+GPS_RAW_INT                 12,000          37.8%          31.1%          33.0%          31.8%          32.0%
+SCALED_IMU                  22,000          10.0%           8.8%           8.1%           8.6%           7.3%
+ATTITUDE                    28,000          82.7%          76.5%          79.4%          79.4%          75.3%
+ATTITUDE_QUATERNION         32,000          79.8%          73.6%          76.4%          76.4%          73.2%
+LOCAL_POSITION_NED          28,000          73.3%          69.1%          70.8%          70.8%          67.4%
+GLOBAL_POSITION_INT         28,000          36.7%          32.0%          34.0%          31.5%          30.4%
+ATTITUDE_TARGET             14,245          72.9%          65.1%          68.1%          67.0%          67.9%
+POSITION_TARGET_LOCAL_NED   19,227          57.6%          51.2%          53.9%          52.5%          53.2%
+TIMESYNC                     6,560          29.9%          30.3%          28.4%          27.3%          27.9%
+ACTUATOR_CONTROL_TARGET     15,703          45.7%          40.2%          42.2%          41.8%          42.0%
+ALTITUDE                    12,416          45.8%          39.7%          41.1%          40.1%          40.8%
+MAVLink, total             218,151          56.2%          51.0%          52.9%          52.3%          50.8%
+NTP                         48,000          16.5%          30.8%          24.9%          20.3%          21.1%
